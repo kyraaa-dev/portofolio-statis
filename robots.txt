@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kyraaa.pages.dev/sitemap.xml
+Sitemap: https://anggawiranata.my.id/sitemap.xml
